@@ -20,7 +20,7 @@ export function DayEditor({ data, date, compact = false }: { data: TrackerData; 
   const stat = dayStat(ctx, date);
 
   const visible = habits.filter((h) => !h.archived || logByHabit.has(h.id));
-  const scheduled = visible.filter((h) => isScheduled(h, date) || (logByHabit.has(h.id) && h.days_of_week.length > 0 && !h.archived && date >= h.start_date));
+  const scheduled = visible.filter((h) => isScheduled(h, date) || logByHabit.has(h.id));
   const others = visible.filter((h) => !scheduled.includes(h));
 
   if (habits.length === 0) {
