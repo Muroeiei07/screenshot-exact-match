@@ -229,3 +229,24 @@
   .print-break { break-before: page; }
   .surface-card { box-shadow: none; break-inside: avoid; }
 }
+
+/* Google sign-in button: colours are fixed by Google's branding guidelines. */
+@utility google-btn {
+  gap: 10px;
+  padding: 0 12px;
+  background-color: #ffffff;
+  border: 1px solid #747775;
+  color: #1f1f1f;
+  font-family: "Google Sans", var(--font-sans);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  transition: background-color 0.15s;
+  &:hover { background-color: #f7f8f8; }
+  &:is(.dark *) {
+    background-color: #131314;
+    border-color: #8e918f;
+    color: #e3e3e3;
+  }
+  &:is(.dark *):hover { background-color: #1e1f20; }
+}
